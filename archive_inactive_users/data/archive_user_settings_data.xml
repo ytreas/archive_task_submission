@@ -1,0 +1,5 @@
+<odoo noupdate="1">
+    <record id="archive_user_settings_singleton" model="archive.user.settings">
+        <field name="excluded_user_ids" eval="[(6, 0, [])]"/>
+    </record>
+</odoo>

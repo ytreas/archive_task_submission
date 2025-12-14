@@ -1,0 +1,29 @@
+<odoo>
+    <record id="view_auto_archive_log_tree" model="ir.ui.view">
+        <field name="name">auto.archive.log.tree</field>
+        <field name="model">auto.archive.log</field>
+        <field name="arch" type="xml">
+            <tree create="false">
+                <field name="create_date"/>
+                <field name="create_uid"/>
+                <field name="action_type"/>
+                <field name="name"/>
+                <field name="user_count"/>
+                <field name="user_ids" widget="many2many_tags"/>
+                <field name="notes"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_auto_archive_log" model="ir.actions.act_window">
+        <field name="name">Auto Archive Logs</field>
+        <field name="res_model">auto.archive.log</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+    <menuitem id="menu_auto_archive_log"
+              name="Auto Archive Logs"
+              parent="base.menu_administration"
+              action="action_auto_archive_log"
+              groups="base.group_system"/>
+</odoo>

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_archive_user_settings,archive.user.settings,model_archive_user_settings,base.group_system,1,1,1,1
+access_auto_archive_log,auto.archive.log,model_auto_archive_log,base.group_system,1,1,1,1
